@@ -1,0 +1,6 @@
+go-basic-api
+*.exe
+*.test
+*.out
+.env
+.DS_Store
